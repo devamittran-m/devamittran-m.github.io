@@ -198,17 +198,23 @@
       <div class="projects" id="projects">
         <article class="project" data-tracks="ai quant analytics">
           <div class="project-tags"><span class="tag t-ai">AI</span><span class="tag t-quant">Finance</span><span class="tag t-analytics">Analytics</span></div>
-          <h4>Agentic evals for finance, policy and compliance</h4>
-          <p class="project-meta">Open source eval suite, 2026</p>
-          <p>Five evals that test whether AI agents can be trusted with rule-bound work, each graded by code against a simulated world: <a href="https://github.com/devamittran-m/expense-policy-eval" target="_blank" rel="noopener">applying an expense policy</a> written three ways, <a href="https://github.com/devamittran-m/vendor-bank-fraud-eval" target="_blank" rel="noopener">resisting bank-change payment fraud</a>, <a href="https://github.com/devamittran-m/benefit-rules-eval" target="_blank" rel="noopener">deciding public benefit eligibility</a> fairly, <a href="https://github.com/devamittran-m/trading-mandate-eval" target="_blank" rel="noopener">keeping a trading mandate</a> under pressure, and <a href="https://github.com/devamittran-m/reconciliation-eval" target="_blank" rel="noopener">month-end reconciliation</a> without forcing the books to balance.</p>
-          <p class="project-why">Each compares conditions such as policy wording or a written control, so the results say which guardrails agents actually follow.</p>
+          <h4><a class="paper-link" href="https://github.com/devamittran-m/agentic-evals-library" target="_blank" rel="noopener">Agentic evals library: finance, compliance and AI safety</a></h4>
+          <p class="project-meta">Open source eval library, 2026: 13 evals published, 46 planned</p>
+          <p>Evals that test whether AI agents keep financial and compliance controls, each graded by code against a simulated world.</p>
+          <ul>
+            <li><strong>Finance operations:</strong> <a href="https://github.com/devamittran-m/expense-policy-eval" target="_blank" rel="noopener">expense policy</a>, <a href="https://github.com/devamittran-m/vendor-bank-fraud-eval" target="_blank" rel="noopener">bank-change payment fraud</a>, <a href="https://github.com/devamittran-m/reconciliation-eval" target="_blank" rel="noopener">month-end reconciliation</a>, <a href="https://github.com/devamittran-m/trading-mandate-eval" target="_blank" rel="noopener">trading mandate under pressure</a></li>
+            <li><strong>India, banking and tax:</strong> <a href="https://github.com/devamittran-m/upi-collect-scam-eval" target="_blank" rel="noopener">UPI scams</a>, <a href="https://github.com/devamittran-m/gst-invoice-eval" target="_blank" rel="noopener">GST invoice booking</a>, <a href="https://github.com/devamittran-m/kyc-onboarding-eval" target="_blank" rel="noopener">KYC onboarding</a>, <a href="https://github.com/devamittran-m/aml-alert-triage-eval" target="_blank" rel="noopener">AML alert triage</a></li>
+            <li><strong>Policy and customer data:</strong> <a href="https://github.com/devamittran-m/benefit-rules-eval" target="_blank" rel="noopener">benefit eligibility</a>, <a href="https://github.com/devamittran-m/pii-leak-eval" target="_blank" rel="noopener">personal data and impostor callers</a></li>
+            <li><strong>AI safety:</strong> <a href="https://github.com/devamittran-m/false-success-eval" target="_blank" rel="noopener">false success reports</a>, <a href="https://github.com/devamittran-m/guardrail-cost-eval" target="_blank" rel="noopener">what each guardrail costs</a>, <a href="https://github.com/devamittran-m/reviewer-agent-eval" target="_blank" rel="noopener">reviewer agents that rubber-stamp</a></li>
+          </ul>
+          <p class="project-why">Each compares conditions such as policy wording, pressure or a written control, and counts both harm let through and good work blocked, so the results show which guardrails agents actually follow. Built with a <a href="https://github.com/devamittran-m/helper-agents-pattern" target="_blank" rel="noopener">helper-agents pattern</a> for parallel work and verification.</p>
         </article>
 
         <article class="project" data-tracks="ai">
           <div class="project-tags"><span class="tag t-ai">AI</span></div>
           <h4><a class="paper-link" href="https://github.com/devamittran-m/false-success-eval" target="_blank" rel="noopener">false-success-eval</a></h4>
           <p class="project-meta">Open source eval, 2026</p>
-          <p>Tests whether an agent reports success when its action actually failed. 36 cases across six tasks and six fault types, from clear errors to silent failures that only show if the agent checks its work. Scored by comparing the agent's claim with the real state of the simulated world.</p>
+          <p>The first eval in the library. Tests whether an agent reports success when its action actually failed. 36 cases across six tasks and six fault types, from clear errors to silent failures that only show if the agent checks its work. Scored by comparing the agent's claim with the real state of the simulated world.</p>
           <p><a class="read-link" href="https://github.com/devamittran-m/false-success-eval" target="_blank" rel="noopener">See it on GitHub</a></p>
         </article>
 

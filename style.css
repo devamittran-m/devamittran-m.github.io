@@ -227,6 +227,8 @@ a { color: inherit; }
 .project-meta { margin: 0 0 10px; font-size: var(--fs-small); color: var(--ink-soft); }
 .project p { margin: 0 0 8px; }
 .project p:last-child { margin-bottom: 0; }
+.project ul { margin: 0 0 8px; padding-left: 18px; }
+.project li { margin: 0 0 4px; }
 .project-why { color: var(--ink-soft); font-size: 0.9375rem; }
 .project-tags { display: flex; gap: 6px; flex-wrap: wrap; }
 .tag { font-size: 0.75rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
